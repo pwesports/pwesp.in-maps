@@ -85,7 +85,7 @@ window.PW_MAPS = [
     locations: [
       { number: 1, name: "Intellect Center", x: 44, y: 16, image: "assets/images/maps/nexterra/locations/01-intellect-center.jpg" },
       { number: 2, name: "Twin Bridge", x: 65, y: 23, image: "assets/images/maps/nexterra/locations/02-twin-bridge.jpg" },
-      { number: 3, name: "Museum", x: 58, y: 34, image: "assets/images/maps/nexterra/locations/03-museum.jpg" },
+      { number: 3, name: "Museum", x: 14, y: 35, image: "assets/images/maps/nexterra/locations/03-museum.jpg" },
       { number: 4, name: "Mortar Ruins", x: 81, y: 33, image: "assets/images/maps/nexterra/locations/04-mortar-ruins.jpg" },
       { number: 5, name: "Turbine", x: 11, y: 55, image: "assets/images/maps/nexterra/locations/05-turbine.jpg" },
       { number: 6, name: "Farmtopia", x: 37, y: 49, image: "assets/images/maps/nexterra/locations/06-farmtopia.jpg" },
